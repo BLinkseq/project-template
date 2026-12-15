@@ -12,6 +12,11 @@ to update:
 - lines 2 and 4 in `docs/package.json` to be named after your project and it's version number
 - replace placeholders on the landing page `docs/src/content/docs/index.mdx`
 
+You will also need to make sure that the GitHub repository publishes the page from an Action. This is done by:
+1. Going into Settings>>Pages
+2. Under `Build and deployment>>Source`, select `GitHub Actions`
+
+
 ## Continuous integration
 This template provides three GitHub Actions:
 
